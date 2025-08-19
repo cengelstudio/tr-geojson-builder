@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+*.log
+*.csv
+*_with_coords.json
+geocode_cache.json
+.DS_Store

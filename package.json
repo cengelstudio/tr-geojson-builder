@@ -1,0 +1,28 @@
+{
+    "name": "tr-geojson-builder",
+    "version": "1.0.0",
+    "description": "Simple geocoding CLI that enriches Turkish province/district JSON with coordinates via OpenStreetMap (Overpass & Nominatim).",
+    "type": "module",
+    "main": "src/geocode.js",
+    "bin": {
+      "tr-geocode": "bin/tr-geocode.mjs"
+    },
+    "scripts": {
+      "start": "node bin/tr-geocode.mjs -i data/districts.json -o dist/districts",
+      "geocode": "node bin/tr-geocode.mjs -i data/districts.json -o dist/districts",
+      "test": "node -e \"console.log('No tests yet')\""
+    },
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/cengelstudio/tr-geojson-builder.git"
+    },
+    "author": "Metehan Alp Saral",
+    "license": "MIT",
+    "bugs": {
+      "url": "https://github.com/cengelstudio/tr-geojson-builder/issues"
+    },
+    "homepage": "https://github.com/cengelstudio/tr-geojson-builder#readme",
+    "engines": {
+      "node": ">=18"
+    }
+  }
